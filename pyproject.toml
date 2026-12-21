@@ -14,7 +14,7 @@ dev = [
   "flake8==7.5.*",
   "flake8-aaa==0.17.*",
   "flake8-pyproject==1.2.*",
-  "mypy==2.4.*",
+  "mypy==2.5.*",
   "pre-commit==4.7.*",
   "pytest==9.2.*",
   "pytest-asyncio==1.5.*",
@@ -22,8 +22,8 @@ dev = [
   "pytest-deadfixtures==4.0.*",
   "pytest-mock==3.17.*",
   "pytest-randomly==5.1.*",
-  "pytest-xdist==3.8.*",
-  "ruff==0.17.7",
+  "pytest-xdist==3.9.*",
+  "ruff==0.17.8",
   "wemake-python-styleguide==1.9.*",
 ]
 
