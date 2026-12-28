@@ -387,30 +387,30 @@ wheels = [
 
 [[package]]
 name = "boto3"
-version = "1.45.3"
+version = "1.45.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "botocore" },
     { name = "jmespath" },
     { name = "s3transfer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/24/44/fc12bb9095b89b899e6bcb3f1697e761ee7f92f08c31b7a4b736c958f705/boto3-1.45.3.tar.gz", hash = "sha256:44ce64993ebd67427820b4aa902a80e4f7edd46ea53e4748d1847f606eeb9163", size = 113992, upload-time = "2026-12-17T20:29:24.885Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/d0/c29821a6eef35c87803e4932df3d7f10865933a15b3abdf1ff1d5aa80209/boto3-1.45.8.tar.gz", hash = "sha256:0e86307c47e7306b8625554d3c611e5a13024864c7bca670dd25211f20977b22", size = 113996, upload-time = "2026-12-23T20:24:36.05Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0c/5d/f67126dbd8d4792f6d99c1bb4cb74c0796b8a07dcb34da966aa10c595d8f/boto3-1.45.3-py3-none-any.whl", hash = "sha256:814c585630223140830d721bfcf989db9fa508392c72bf13238f9bf370131d26", size = 140979, upload-time = "2026-12-17T20:29:23.432Z" },
+    { url = "https://files.pythonhosted.org/packages/59/da/6d31c04e98e91797e29415fd1379e68b83f9c2d38ad26ed633af84658507/boto3-1.45.8-py3-none-any.whl", hash = "sha256:a431015e3ceb770c82c8742c43ab0371045576f36931ed9701698602d20dd974", size = 140982, upload-time = "2026-12-23T20:24:34.588Z" },
 ]
 
 [[package]]
 name = "botocore"
-version = "1.45.5"
+version = "1.45.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jmespath" },
     { name = "python-dateutil" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e9/a6/de068054acb85dde1cdc80ca92925be9d94ebcb73bb3f70059e63885f8b0/botocore-1.45.5.tar.gz", hash = "sha256:7f9ce313e76d13cd78b6f32ad4de12e8e4e9d025f31c29df97dfd12ee688bda9", size = 18009936, upload-time = "2026-12-18T23:23:42.186Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/01/7a/5d948bf99a02c7a0a0642b8d57c797dbf356c14e5621cba81e66f1b141df/botocore-1.45.8.tar.gz", hash = "sha256:af24fc2f48b7219ebf327d277c0f1be9bced28151f8a3635e98a5c3c8f4f48b6", size = 18059106, upload-time = "2026-12-23T20:24:31.463Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/39/c2b410dfe5b0dec393efd422091fa9c92000ac1b75a4e9489c44e1e8c011/botocore-1.45.5-py3-none-any.whl", hash = "sha256:61c8dfd2c779b772305c3abb41f070424215eec602fb6ef2449ae5843982c3e4", size = 17703171, upload-time = "2026-12-18T23:23:38.676Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/dd/3afb304bf07b478ba4a4219b28214516d63ff5890e8148945a262a397391/botocore-1.45.8-py3-none-any.whl", hash = "sha256:5f17347946d1d13293c2ffba1b8c3ea614adf7a1e55f15190db1325527f05464", size = 17748074, upload-time = "2026-12-23T20:24:28.874Z" },
 ]
 
 [[package]]
@@ -667,7 +667,7 @@ wheels = [
 
 [[package]]
 name = "copier"
-version = "9.19.1"
+version = "9.19.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama" },
@@ -684,9 +684,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "questionary" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fb/16/c299f48d12a97c1fc51294cbb7874ad1ba701e8383559c85c7c0edfe7a28/copier-9.19.1.tar.gz", hash = "sha256:3fe48c38a290c90dfa67cfc7811bc3f576c03f59d3a1e6a09a8d46c2f0403988", size = 679744, upload-time = "2026-10-13T15:04:17.725Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d8/3c/bfd2a38eb41e397cb51205c393c27cae6ffb747de32b8dfa67f93c479daf/copier-9.19.2.tar.gz", hash = "sha256:01bbcf6eacd7c9bf364ca45190fd5e1364ee55854de6ddfe60c92464f4e100d9", size = 675762, upload-time = "2026-12-22T20:02:22.879Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2c/d7/8b9d508dda3b1ca828fb7e5ad26ca1bcb18b0b440f56c73625891ceedc7b/copier-9.19.1-py3-none-any.whl", hash = "sha256:1779270f5082b168982a4ec356afbca24545b3cf1ebb587d1dff843bb5bc9858", size = 68906, upload-time = "2026-10-13T15:04:16.074Z" },
+    { url = "https://files.pythonhosted.org/packages/aa/9a/a24a4b931f03707de03134f2f1a729454f1e4438cf730913ffc01fd89042/copier-9.19.2-py3-none-any.whl", hash = "sha256:deaee7dd8f7cf0919d29bfefbedab4aeae2ab5bd301e4887e5b3410862555a34", size = 72492, upload-time = "2026-12-22T20:02:21.557Z" },
 ]
 
 [[package]]
@@ -1817,11 +1817,11 @@ wheels = [
 
 [[package]]
 name = "microsoft-teams-cards"
-version = "2.3.0"
+version = "2.3.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e8/84/7512357748537244515bff43d30283e960bfcf630e9be26f218f127c63ea/microsoft_teams_cards-2.3.0.tar.gz", hash = "sha256:af6273f00568b59a6eef4046b2446ac46865825abbdac89d26158786c018353f", size = 27851, upload-time = "2026-12-11T20:53:29.283Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/55/8ddf10d60b6c7e28bfac9ad42b6a488f722e8601369643e03bd88758a6cd/microsoft_teams_cards-2.3.1.tar.gz", hash = "sha256:9653e3fda2882703a9582569f6927b8b953ce4abfaf15f5e078a9d7b3c17e143", size = 27852, upload-time = "2026-12-22T18:44:49.094Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/96/2e/bdd4a754d55827e359d0183d6f1581b8a92460e548ae4e9750c41436761c/microsoft_teams_cards-2.3.0-py3-none-any.whl", hash = "sha256:efa391f4401755989a33ff42951048291ef82a7ac460c28acf84c0adea48ead1", size = 29520, upload-time = "2026-12-11T20:53:38.337Z" },
+    { url = "https://files.pythonhosted.org/packages/a7/26/2131525277ef1555344ee78f788b4846a8086145181416d4b055ab406b5f/microsoft_teams_cards-2.3.1-py3-none-any.whl", hash = "sha256:5b6ed0fb1af6a64744044bff1c9eb81a115c50eb269541e996058299244acfa1", size = 29519, upload-time = "2026-12-22T18:44:57.634Z" },
 ]
 
 [[package]]
@@ -1866,7 +1866,7 @@ requires-dist = [
     { name = "boto3", marker = "extra == 'ses'", specifier = ">=1.44.18,<2" },
     { name = "httpx", marker = "extra == 'teams'", specifier = ">=0.28,<1" },
     { name = "jinja2", marker = "extra == 'ses'", specifier = ">=3.1,<4" },
-    { name = "microsoft-teams-cards", marker = "extra == 'teams'", specifier = ">=2.3.0,<3" },
+    { name = "microsoft-teams-cards", marker = "extra == 'teams'", specifier = ">=2.3.1,<3" },
 ]
 provides-extras = ["teams", "ses"]
 
@@ -1875,7 +1875,7 @@ dev = [
     { name = "boto3", specifier = ">=1.44.18,<2" },
     { name = "httpx", specifier = ">=0.28,<1" },
     { name = "jinja2", specifier = ">=3.1,<4" },
-    { name = "microsoft-teams-cards", specifier = ">=2.3.0,<3" },
+    { name = "microsoft-teams-cards", specifier = ">=2.3.1,<3" },
     { name = "respx", specifier = "==0.23.*" },
 ]
 
